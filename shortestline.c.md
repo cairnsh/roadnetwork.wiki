@@ -4,7 +4,7 @@
 
 `to_lines(l1, list)` returns the shortest line between `l1` and a big list of lines `list`. Pretty much like this:
 
-    candidates = map(lambda l: to_line(l1, l) list)
+    candidates = map(lambda l: to_line(l1, l), list)
     shortest = None
     shortest_length = None
     for candidate in candidates:
