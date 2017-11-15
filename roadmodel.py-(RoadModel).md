@@ -4,7 +4,9 @@
 
 **Note: `RoadModel.connect` writes out the lengths of the shortest paths to a file, `len.dat`**
 
-**To implement:** `SingleComponentRoadModel` could be a model where we take one point and connect it to the existing network, and there's only ever one component.
+## To implement:
+
+`SingleComponentRoadModel` could be a model where we take one point and connect it to the existing network, and there's only ever one component.
 
 `SingleComponentRoadModel.connect(p0)` could take one point and finds the shortest line connecting it to the network.
 This would be easier to get statistics for, since we only have to deal with one line at a time, and we don't have to worry about statistics for the lines connecting components together.
