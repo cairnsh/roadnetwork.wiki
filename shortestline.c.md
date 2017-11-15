@@ -13,7 +13,7 @@
             shortest_length = length(candidate)
     return shortest
 
-except in C. I'm not sure if the C extension is really faster than doing this in Python now, but it could be faster if the list were a numpy array or something.
+except in C. I'm not sure if the C extension is really faster than doing this in Python now, because it probably takes a while to get all of the lines out of the Python list, but it could be faster if the list were a numpy array or something.
 
 `to_pt(p, l)` returns the shortest line between a point `p` and a line `l`
 
