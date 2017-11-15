@@ -19,4 +19,4 @@ except in C. I'm not sure if the C extension is really faster than doing this in
 
 `pt_to_lines(p, list)` returns the shortest line between `p` and a big list of lines `list`
 
-**Note: a point is a tuple `(x1, y1)` and a line is a tuple `(x1, y1, x2, y2)`**
+**Note: a point is a tuple of floats `(x1, y1)` and a line is `(x1, y1, x2, y2)`**
