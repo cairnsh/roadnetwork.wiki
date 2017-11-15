@@ -1,4 +1,4 @@
-`RoadsCanvas` is in charge of the display. It owns an instance of RoadModel, and when the user interface is idle, it adds two random points and connects them with the road model, gets the list of new lines that were created during that process, and draws them on its canvas.
+`RoadsCanvas` is in charge of the display. It owns an instance of `RoadModel`, and it knows how to pick two random points and connect them with the road model, get the list of new lines that were created during that process, and draw them on its canvas.
 
 `RoadsCanvas.__init__(c, text='')` makes an empty roadmodel and takes charge of a tkinter Canvas (`c`)
 
