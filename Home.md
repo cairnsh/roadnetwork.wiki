@@ -1,3 +1,3 @@
 Documentation:
 
-[[RoadModel]] models the road network and knows how to add new points.
+roadmodel.[[RoadModel]] models the road network and knows how to add new points.
