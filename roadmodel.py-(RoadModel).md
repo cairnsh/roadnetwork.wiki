@@ -2,7 +2,7 @@
 
 `RoadModel.connect(p0, p1)` takes two points and finds the shortest collection of segments that will connect the two points together in the model, possibly via some components. Then it adds those lines and combines the components that are connected by those lines. This is probably where the statistics gathering methods should go.
 
-**Note: This function actually does write out the lengths of the shortest paths to a file, ``len.dat``**
+**Note: This function writes out the lengths of the shortest paths to a file, `len.dat`**
 
 **To implement:** `SingleComponentRoadModel` could be a model where we take one point and connect it to the existing network, and there's only ever one component.
 
